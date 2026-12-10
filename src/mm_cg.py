@@ -1,4 +1,9 @@
+"""
+MM-CG image reconstruction from random noisy pixel samples using a DCT-l_p prior.
 
+Run from anywhere:  python src/mm_cg.py
+Outputs go to results/mm_cg/.
+"""
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.fftpack import dct, idct
@@ -8,8 +13,11 @@ import time
 import os
 from tqdm.auto import tqdm
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(ROOT, "data")
+RESULTS_DIR = os.path.join(ROOT, "results", "mm_cg")
+
 def dct2(x):
-    # apply 1D dct (type II, orthonormal) on rows then cols
     return dct(dct(x.T, norm='ortho').T, norm='ortho')
 
 def idct2(x):
@@ -77,7 +85,7 @@ def mm_cg_reconstruct(m, mask, lam, p=0.4, eps=1e-6,
         # CG solve: M^{(k)} x = b
         # use previous xk as initial guess
         x0 = xk.ravel()
-        x_sol, info = cg(linop, b, x0=x0, tol=tol_cg, maxiter=10*N)
+        x_sol, info = cg(linop, b, x0=x0, rtol=tol_cg, maxiter=10*N)
         # info==0 : converged; >0 number of iterations, <0 error
 
         x_next = x_sol.reshape(shape)
@@ -115,7 +123,7 @@ def mm_cg_reconstruct(m, mask, lam, p=0.4, eps=1e-6,
     return xk, diagnostics
 def run_experiments(image_paths, sampling_ratios=[0.1,0.2,0.3,0.5],
                     p_list=[0.3,0.4,0.5],
-                    lambda_grid=[0.001, 0.001, 0.01, 0.1, 1],
+                    lambda_grid=[1e-4, 1e-3, 1e-2, 1e-1, 1],
                     snr_db=30.0,
                     eps=1e-6,
                     rng_seed=0,
@@ -223,8 +231,8 @@ def run_experiments(image_paths, sampling_ratios=[0.1,0.2,0.3,0.5],
 
 
 if __name__ == "__main__":
-    # update paths to your images (cameraman, barbara/lena)
-    image_paths = ["cameraman.tif","lena.png"]  # ensure these files exist in working dir
+    image_paths = [os.path.join(DATA_DIR, "cameraman.tif"),
+                   os.path.join(DATA_DIR, "lena.png")]
     res = run_experiments(image_paths,
                     sampling_ratios=[0.1,0.2,0.3,0.5],
                     p_list=[0.3,0.4,0.5],
@@ -232,5 +240,5 @@ if __name__ == "__main__":
                     snr_db=30.0,
                     eps=1e-6,
                     rng_seed=42,
-                    out_dir='results_mm_cg')
+                    out_dir=RESULTS_DIR)
     print(res)

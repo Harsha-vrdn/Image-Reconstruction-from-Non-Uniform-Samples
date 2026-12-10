@@ -1,0 +1,15 @@
+{'outer': 0, 'inner_iters': 47, 'rel_change': 1.6524088382720947, 'primal_res': 5.771769065177068e-05, 'dual_res': 8.700478792889044e-05}
+{'outer': 1, 'inner_iters': 37, 'rel_change': 0.031501010060310364, 'primal_res': 5.285011138767004e-05, 'dual_res': 8.189864456653595e-05}
+{'outer': 2, 'inner_iters': 34, 'rel_change': 0.010102355852723122, 'primal_res': 6.310710159596056e-05, 'dual_res': 9.990438411477953e-05}
+{'outer': 3, 'inner_iters': 34, 'rel_change': 0.004712413530796766, 'primal_res': 5.280464392853901e-05, 'dual_res': 7.996420026756823e-05}
+{'outer': 4, 'inner_iters': 33, 'rel_change': 0.0014880133094266057, 'primal_res': 6.155104347271845e-05, 'dual_res': 9.580844198353589e-05}
+{'outer': 5, 'inner_iters': 33, 'rel_change': 0.0014261342585086823, 'primal_res': 5.96036043134518e-05, 'dual_res': 9.23733678064309e-05}
+{'outer': 6, 'inner_iters': 33, 'rel_change': 0.0034776641987264156, 'primal_res': 5.558402699534781e-05, 'dual_res': 8.592411904828623e-05}
+{'outer': 7, 'inner_iters': 33, 'rel_change': 0.00035713345278054476, 'primal_res': 5.670841710525565e-05, 'dual_res': 8.565525058656931e-05}
+{'outer': 8, 'inner_iters': 33, 'rel_change': 0.00037645859993062913, 'primal_res': 5.640614836011082e-05, 'dual_res': 8.561973663745448e-05}
+{'outer': 9, 'inner_iters': 33, 'rel_change': 0.0004731103254016489, 'primal_res': 5.6745699112070724e-05, 'dual_res': 8.542449359083548e-05}
+{'outer': 10, 'inner_iters': 33, 'rel_change': 0.0006864325259812176, 'primal_res': 5.624810728477314e-05, 'dual_res': 8.577280095778406e-05}
+{'outer': 11, 'inner_iters': 33, 'rel_change': 0.0011703894706442952, 'primal_res': 5.5138028983492404e-05, 'dual_res': 8.412755414610729e-05}
+{'outer': 12, 'inner_iters': 33, 'rel_change': 0.0025394149124622345, 'primal_res': 5.532021168619394e-05, 'dual_res': 8.323405199917033e-05}
+{'outer': 13, 'inner_iters': 33, 'rel_change': 0.0034949074033647776, 'primal_res': 5.063365097157657e-05, 'dual_res': 7.711292710155249e-05}
+{'outer': 14, 'inner_iters': 33, 'rel_change': 5.9330348449293524e-05, 'primal_res': 5.038852395955473e-05, 'dual_res': 7.563817780464888e-05}

@@ -1,0 +1,16 @@
+p,lambda,reconstruction,comparison,history,outer_iters,final_rel_change,psnr
+0.3,0.0001,results/mm_admm/recon_p0.3_lambda1e-04.png,results/mm_admm/comparison_p0.3_lambda1e-04.png,results/mm_admm/history_p0.3_lambda1e-04.txt,85,9.468359348829836e-05,11.394213676452637
+0.3,0.001,results/mm_admm/recon_p0.3_lambda1e-03.png,results/mm_admm/comparison_p0.3_lambda1e-03.png,results/mm_admm/history_p0.3_lambda1e-03.txt,75,9.880346624413505e-05,13.893485069274902
+0.3,0.01,results/mm_admm/recon_p0.3_lambda1e-02.png,results/mm_admm/comparison_p0.3_lambda1e-02.png,results/mm_admm/history_p0.3_lambda1e-02.txt,80,9.339058306068182e-05,21.203285217285156
+0.3,0.1,results/mm_admm/recon_p0.3_lambda1e-01.png,results/mm_admm/comparison_p0.3_lambda1e-01.png,results/mm_admm/history_p0.3_lambda1e-01.txt,24,5.5536300351377577e-05,21.60708236694336
+0.3,1.0,results/mm_admm/recon_p0.3_lambda1e+00.png,results/mm_admm/comparison_p0.3_lambda1e+00.png,results/mm_admm/history_p0.3_lambda1e+00.txt,10,8.164897008100525e-05,18.26677131652832
+0.4,0.0001,results/mm_admm/recon_p0.4_lambda1e-04.png,results/mm_admm/comparison_p0.4_lambda1e-04.png,results/mm_admm/history_p0.4_lambda1e-04.txt,65,7.078857743181288e-05,11.75185775756836
+0.4,0.001,results/mm_admm/recon_p0.4_lambda1e-03.png,results/mm_admm/comparison_p0.4_lambda1e-03.png,results/mm_admm/history_p0.4_lambda1e-03.txt,69,9.004477033158764e-05,14.599970817565918
+0.4,0.01,results/mm_admm/recon_p0.4_lambda1e-02.png,results/mm_admm/comparison_p0.4_lambda1e-02.png,results/mm_admm/history_p0.4_lambda1e-02.txt,60,8.048417657846585e-05,21.645610809326172
+0.4,0.1,results/mm_admm/recon_p0.4_lambda1e-01.png,results/mm_admm/comparison_p0.4_lambda1e-01.png,results/mm_admm/history_p0.4_lambda1e-01.txt,14,9.277319622924551e-05,21.515274047851562
+0.4,1.0,results/mm_admm/recon_p0.4_lambda1e+00.png,results/mm_admm/comparison_p0.4_lambda1e+00.png,results/mm_admm/history_p0.4_lambda1e+00.txt,15,5.9330348449293524e-05,17.868301391601562
+0.5,0.0001,results/mm_admm/recon_p0.5_lambda1e-04.png,results/mm_admm/comparison_p0.5_lambda1e-04.png,results/mm_admm/history_p0.5_lambda1e-04.txt,57,9.030158253153786e-05,12.190302848815918
+0.5,0.001,results/mm_admm/recon_p0.5_lambda1e-03.png,results/mm_admm/comparison_p0.5_lambda1e-03.png,results/mm_admm/history_p0.5_lambda1e-03.txt,76,5.46669980394654e-05,15.337592124938965
+0.5,0.01,results/mm_admm/recon_p0.5_lambda1e-02.png,results/mm_admm/comparison_p0.5_lambda1e-02.png,results/mm_admm/history_p0.5_lambda1e-02.txt,56,5.4000771342543885e-05,21.95016860961914
+0.5,0.1,results/mm_admm/recon_p0.5_lambda1e-01.png,results/mm_admm/comparison_p0.5_lambda1e-01.png,results/mm_admm/history_p0.5_lambda1e-01.txt,22,3.7308964238036424e-05,21.448163986206055
+0.5,1.0,results/mm_admm/recon_p0.5_lambda1e+00.png,results/mm_admm/comparison_p0.5_lambda1e+00.png,results/mm_admm/history_p0.5_lambda1e+00.txt,11,6.881274748593569e-05,17.514806747436523
